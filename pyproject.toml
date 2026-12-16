@@ -1,0 +1,10 @@
+[project]
+name = "aml-kyc-risk-engine"
+version = "0.1.0"
+description = "AML/KYC Risk Analytics & Data Quality Engine (SQL, Python/Pandas, Power BI)"
+requires-python = ">=3.9"
+dependencies = ["pandas>=2.0", "numpy>=1.24"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
